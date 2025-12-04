@@ -1,0 +1,13 @@
+<div>
+  <a routerLink="/join" class="btn-join" title="Join a room">
+    <span class="material-symbols-outlined icon-small">arrow_back</span>
+    Join Room
+  </a>
+  @if(room){
+  <button class="btn-generate" (click)="copyRoomLink()">
+    <span class="material-symbols-outlined icon-small">casino</span>
+    Copy Room ID
+  </button>
+  }
+  <app-editor></app-editor>
+</div>

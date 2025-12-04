@@ -1,0 +1,10 @@
+/Users/dtagulla/Desktop/vo/code-edtior-autocompleter/src/main/java/com/griddynamics/codeedtior/autocompleter/CodeEdtiorAutocompleterApplication.java
+/Users/dtagulla/Desktop/vo/code-edtior-autocompleter/src/main/java/com/griddynamics/codeedtior/autocompleter/advice/RestExceptionHandler.java
+/Users/dtagulla/Desktop/vo/code-edtior-autocompleter/src/main/java/com/griddynamics/codeedtior/autocompleter/config/AppConfig.java
+/Users/dtagulla/Desktop/vo/code-edtior-autocompleter/src/main/java/com/griddynamics/codeedtior/autocompleter/controller/AutocompleteController.java
+/Users/dtagulla/Desktop/vo/code-edtior-autocompleter/src/main/java/com/griddynamics/codeedtior/autocompleter/dto/CompletionRequest.java
+/Users/dtagulla/Desktop/vo/code-edtior-autocompleter/src/main/java/com/griddynamics/codeedtior/autocompleter/dto/CompletionResponse.java
+/Users/dtagulla/Desktop/vo/code-edtior-autocompleter/src/main/java/com/griddynamics/codeedtior/autocompleter/dto/ErrorResponse.java
+/Users/dtagulla/Desktop/vo/code-edtior-autocompleter/src/main/java/com/griddynamics/codeedtior/autocompleter/dto/Suggestion.java
+/Users/dtagulla/Desktop/vo/code-edtior-autocompleter/src/main/java/com/griddynamics/codeedtior/autocompleter/exception/JsonParsingException.java
+/Users/dtagulla/Desktop/vo/code-edtior-autocompleter/src/main/java/com/griddynamics/codeedtior/autocompleter/service/AutocompleteService.java

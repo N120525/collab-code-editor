@@ -1,0 +1,33 @@
+.btn-generate {
+  background-color: #374151;
+  color: white;
+  padding: 12px 16px;
+  border-radius: 0.75rem;
+  font-size: 1rem;
+  font-weight: 500;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+    margin-left: 40px;
+    margin-top: 15px;
+}
+
+.btn-generate:hover {
+  background-color: #4b5563;
+}
+
+.btn-join{
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px;
+    background: #374151;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 600;
+    margin-left: 43px;
+    margin-top: 10px;
+    font-size: 12px;
+    }

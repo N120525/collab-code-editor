@@ -1,0 +1,29 @@
+.editor-container {
+  height: calc(100vh - 200px);
+  background-color: #ffffff;
+  width: calc(100vw - 90px);
+  margin: auto;
+  border: 1px solid rebeccapurple;
+  overflow-y: auto;
+}
+.info-message {
+  margin-left: 40px;
+}
+.editor-wrapper {
+  position: relative;
+}
+.over-lay {
+  position: absolute;
+  width: calc(100vw - 90px);
+  height: calc(100vh - 200px);
+  background-color: #847c8780;
+  z-index: 10;
+  left: 46px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+      font-size: 24px;
+    font-weight: 500;
+    color: #3c3434;
+    cursor: pointer;
+}

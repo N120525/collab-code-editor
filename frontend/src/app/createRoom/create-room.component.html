@@ -1,0 +1,32 @@
+<div class="page-container">
+  <div class="content-box">
+    <div class="logo-wrapper">
+      <span class="material-symbols-outlined logo-icon">code_blocks</span>
+    </div>
+
+    <h1 class="title">Create New Room</h1>
+    <p class="subtitle">Enter a name for your room or let us generate one for you.</p>
+
+    <div class="form-section">
+      <label class="input-group">
+        <input
+          [(ngModel)]="roomName"
+          class="input-field"
+          placeholder="Enter Room Name ex: room-12"
+          type="text"
+        />
+      </label>
+       @if(!roomName && error){
+          <p class="error-message">{{error}}</p>
+       }
+      <button class="btn-generate" (click)="generateRandomId()">
+        <span class="material-symbols-outlined icon-small">casino</span>
+        Generate Random ID
+      </button>
+    </div>
+  </div>
+
+  <div class="footer-box">
+    <button class="btn-primary" (click)="createRoom()">Create Room</button>
+  </div>
+</div>

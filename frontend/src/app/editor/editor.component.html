@@ -1,0 +1,7 @@
+<p class="info-message">Press <b>Ctrl + . (Control + Dot)</b> to activate auto-completion.</p>
+<div class="editor-wrapper">
+  @if(toggleOverlay){
+  <div (click)="removeOverlay()" class="over-lay">Click here to write and share your collaboration code.</div>
+  }
+  <div class="editor-container" #editorHost></div>
+</div>

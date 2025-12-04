@@ -1,0 +1,50 @@
+<div class="page-container">
+  <div class="content-wrapper">
+    <div class="card">
+      <!-- Header -->
+      <div class="header">
+        <div class="logo">
+          <span class="material-symbols-outlined">code_blocks</span>
+        </div>
+
+        <h1 class="title">CodeSync</h1>
+        <p class="subtitle">Real-time, collaborative coding.</p>
+      </div>
+
+      <!-- Form Section -->
+      <div class="form-section">
+        <label class="input-group">
+          <p class="input-label">Room Code</p>
+          <input class="input-field" [(ngModel)]="roomCode" placeholder="Enter Room Code" />
+          @if(errorMessage){
+          <p class="error-message">{{ errorMessage }}</p>
+          }
+        </label>
+
+        <button
+          [disabled]="!roomCode"
+          [class.btn-primary]="roomCode"
+          [class.disable-btn]="!roomCode"
+          (click)="joinRoom()"
+        >
+          Join Room
+        </button>
+        <button class="btn-secondary" (click)="createRoom()">Create a New Room</button>
+      </div>
+    </div>
+    <div class="active-rooms-container">
+      <h1 class="active-rooms-title">Active Rooms</h1>
+      <ul class="active-room-list">
+        @if (activeRooms && activeRooms.length) {
+          @for (item of activeRooms; track item) {
+        <li class="active-room-item">
+          <span class="room-name">{{ item }}</span>
+          <button class="join-room-btn" (click)="joinActiveRoom(item)">Join</button>
+        </li>
+        } } @else {
+        <li class="no-rooms">No active rooms are present</li>
+        }
+      </ul>
+    </div>
+  </div>
+</div>
